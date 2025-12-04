@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj670al5xj4gk"]
+
+[ext_resource type="PackedScene" uid="uid://b8t3vx00paelw" path="res://assets/OneBall.blend" id="1_1bs4v"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_h8fyp"]
+radius = 0.029
+
+[node name="OneBall" type="RigidBody3D" groups=["AllBalls", "OtherBalls"]]
+
+[node name="OneBall" parent="." instance=ExtResource("1_1bs4v")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_h8fyp")

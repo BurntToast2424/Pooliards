@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://5re1p0hib5yw"]
+
+[ext_resource type="PackedScene" uid="uid://jy1nnngkcmu1" path="res://Objects/table.tscn" id="1_4knkb"]
+[ext_resource type="PackedScene" uid="uid://cjwemuxbdbjun" path="res://Objects/cue_ball.tscn" id="2_rboek"]
+[ext_resource type="PackedScene" uid="uid://cfchfri3uloyv" path="res://Objects/cue_stick.tscn" id="3_1c1er"]
+[ext_resource type="PackedScene" uid="uid://dj670al5xj4gk" path="res://Objects/1_ball.tscn" id="4_rboek"]
+
+[node name="Billiards" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.5293567, 0.84839934, 0, -0.84839934, 0.5293567, 0, 1.2398064, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="Table" parent="." instance=ExtResource("1_4knkb")]
+
+[node name="CueBall" parent="." instance=ExtResource("2_rboek")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5533994, 0.151, -0.407)
+
+[node name="CueStick" parent="." instance=ExtResource("3_1c1er")]
+transform = Transform3D(1, 0, 0, 0, 0.99644756, -0.084217004, 0, 0.084217004, 0.99644756, 0, 0.15572196, -1.219)
+gravity_scale = 0.0
+
+[node name="OneBall" parent="." instance=ExtResource("4_rboek")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.556304, 0.14666101, -0.1490601)
